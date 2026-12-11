@@ -1,4 +1,4 @@
-#import "template/lib.typ": *
+#import "@local/naju-minutes:0.1.0": *
 
 #show: protokoll.with(
   title: "Test Titel",
@@ -9,7 +9,10 @@
   moderator: "Test Moderator",
   present: ("Fyaunz", "Test Person 1", "Test Person 2"),
   absent: "Test Person 3",
+  lang: "de",
 )
+
+#day[Samstag]
 
 = Test Heading
 
@@ -21,6 +24,8 @@
 #vote("Testabstimmung", 12, 10, 10)
 
 #lorem(40)
+
+#day[Sonntag]
 
 = Zweiter Test Heading
 

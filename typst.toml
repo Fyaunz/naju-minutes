@@ -1,0 +1,14 @@
+[package]
+name = "naju-minutes"
+version = "0.1.0"
+entrypoint = "src/lib.typ"
+authors = ["Fyaunz <https://github.com/Fyaunz>"]
+license = "MIT"
+description = "Meeting minutes with agenda, votes and to-do lists."
+repository = "https://github.com/Fyaunz/naju-minutes"
+categories = ["office"]
+compiler = "0.15.0"
+
+[template]
+path = "template"
+entrypoint = "main.typ"

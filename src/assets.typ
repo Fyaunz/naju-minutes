@@ -1,6 +1,12 @@
 // Logo and icons. The files themselves live in `resources/`.
 
-#let logo(height) = image("../resources/Logo.png", height: height)
+#let default-logo = image("../resources/Logo.png")
+
+// Scales a logo image to the given height.
+#let sized-logo(logo, height) = {
+  set image(height: height)
+  logo
+}
 
 #let icon(name) = box(
   height: 0.8em,
